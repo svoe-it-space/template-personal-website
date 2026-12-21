@@ -1,4 +1,4 @@
-name: Publish
+name: Публікація
 on:
   push:
     branches: [main]

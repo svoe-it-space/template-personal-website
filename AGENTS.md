@@ -1,16 +1,16 @@
-# Instructions for Codex
+# Інструкції для Codex
 
-This is a student's personal website. The student is a beginner: reply in Ukrainian, in plain words.
+Це особистий сайт учасника курсу. Учасник новачок: відповідайте українською, простими словами.
 
-- The site is static: HTML, CSS and plain JavaScript in `site/`. No build step, no frameworks.
-- Only `site/` gets published. Use relative links.
-- Every page needs `lang`, a `<title>` and a meta description, or the checks fail.
-- Every page also needs `<link rel="canonical" href="__SITE_URL__/page.html">` and Open Graph tags.
-  Keep `__SITE_URL__` as written: publishing replaces it with the real address. `sitemap.xml` is
-  generated automatically, so do not create it by hand.
-- Images need `alt` text and should be under 300 KB.
-- Never commit passwords, private keys or service account files. The repository is public.
-  The web `firebaseConfig` is not a secret.
-- Never loosen `firestore.rules` to `if true`. If rules change, tell the student to publish them in the Firebase console.
-- Never invent facts, reviews or clients. Ask the student.
-- Make one change at a time, then say how to check it. The student pushes from GitHub Desktop.
+- Сайт статичний: HTML, CSS і звичайний JavaScript у `site/`. Без збирання та фреймворків.
+- Публікується лише `site/`. Використовуйте відносні посилання.
+- Кожна сторінка повинна мати `lang`, `<title>` і meta description, інакше перевірки не пройдуть.
+- Кожна сторінка також потребує `<link rel="canonical" href="__SITE_URL__/page.html">` і тегів Open Graph.
+  Залишайте `__SITE_URL__` як є: під час публікації його замінить справжня адреса. `sitemap.xml`
+  створюється автоматично, не створюйте його вручну.
+- Зображення мають мати `alt` і бути менші за 300 КБ.
+- Ніколи не додавайте в репозиторій паролі, приватні ключі чи файли сервісних акаунтів. Репозиторій публічний.
+  Вебналаштування `firebaseConfig` не є секретом.
+- Ніколи не послаблюйте `firestore.rules` до `if true`. Якщо правила змінились, скажіть опублікувати їх у консолі Firebase.
+- Не вигадуйте фактів, відгуків чи клієнтів. Запитайте учасника.
+- Робіть одну зміну за раз і пояснюйте, як її перевірити. Учасник надсилає зміни з GitHub Desktop.

@@ -1,7 +1,6 @@
 name: Публікація
 on:
   push:
-    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -12,4 +11,4 @@ permissions:
 
 jobs:
   site:
-    uses: svoe-it-space/workflows/.github/workflows/site.yml@main
+    uses: svoe-it-space/workflows/.github/workflows/site.yml@master

@@ -1,6 +1,20 @@
-body { margin: 0; font: 1.0625rem/1.6 system-ui, sans-serif; color: #222; background: #faf9f5; }
+/* Кольори та шрифти всього сайту. Щоб змінити вигляд, почніть звідси. */
+:root {
+  --text: #222;
+  --background: #faf9f5;
+  --accent: #222;
+  --on-accent: #fff;
+  --line: #767676;
+  --font: system-ui, sans-serif;
+}
+
+body { margin: 0; font: 1.0625rem/1.6 var(--font); color: var(--text); background: var(--background); overflow-wrap: break-word; }
 main { width: min(100% - 2rem, 36rem); margin: 4rem auto; }
+h1, h2 { line-height: 1.2; }
+img { max-width: 100%; height: auto; }
+a { color: inherit; }
 label { display: block; margin-bottom: 1rem; }
-input, textarea { display: block; box-sizing: border-box; width: 100%; margin-top: .25rem; padding: .6rem; font: inherit; border: 1px solid #bbb; border-radius: 6px; }
-button { font: inherit; padding: .7rem 1.4rem; border: 0; border-radius: 6px; background: #222; color: #fff; cursor: pointer; }
+input, textarea { display: block; box-sizing: border-box; width: 100%; margin-top: .25rem; padding: .6rem; font: inherit; border: 1px solid var(--line); border-radius: 6px; }
+button { font: inherit; padding: .7rem 1.4rem; border: 0; border-radius: 6px; background: var(--accent); color: var(--on-accent); cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .trap { position: absolute; left: -9999px; }

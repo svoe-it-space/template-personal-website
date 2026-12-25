@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   site:
-    uses: svoe-it-space/workflows/.github/workflows/site.yml@master
+    uses: svoe-it-space/workflows/.github/workflows/site.yml@v1
